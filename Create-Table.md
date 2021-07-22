@@ -62,6 +62,8 @@ CREATE TABLE branch_supplier (
 );
 
 ```
+#### Notice that instead of ON DELETE SET NULL, we have to use ON DELETE CASCADE because we have two PRIMARY KEY in the table
+#### ON DELETE CASCADE on branch_supplier means when I delete a branch, the entire row that associate with branch id will be deleted on branch_supplier.
 -- -----------------------------------------------------------------------------
 ### Inserting data 
 #### Some examples of inserting full data at once or update later
