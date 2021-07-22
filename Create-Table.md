@@ -1,4 +1,7 @@
-<img src="https://github.com/atomb0mb/sqlbasic/blob/main/Database.png" alt="db picture" width="500" height="700">
+<p align="center">
+<img src="https://github.com/atomb0mb/sqlbasic/blob/main/Database.png" alt="db picture" width="550" height="700">
+</p>
+
 
 ### Creates all tables 
 ```
