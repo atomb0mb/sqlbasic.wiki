@@ -21,7 +21,7 @@ CREATE TABLE branch (
   FOREIGN KEY(mgr_id) REFERENCES employee(emp_id) ON DELETE SET NULL
 );
 ```
-** Now we may register the foreign key since the branch table doesn't exist when creating employee table**
+#### Now we may register the foreign key since the branch table doesn't exist when creating employee table
 ```
 ALTER TABLE employee
 ADD FOREIGN KEY(branch_id)
