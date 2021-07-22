@@ -1,5 +1,5 @@
 # Welcome to my SQL cheatsheet!
 
-## Database Intro and Overview
+<img src="https://github.com/atomb0mb/sqlbasic/blob/main/Database.png" alt="db picture" width="800" height="1000">
 
 
