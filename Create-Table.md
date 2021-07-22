@@ -21,9 +21,10 @@ CREATE TABLE branch (
   branch_name VARCHAR(40),
   mgr_id INT,
   mgr_start_date DATE,
-  FOREIGN KEY(mgr_id) REFERENCES employee(emp_id) ON DELETE SET NULL
+  FOREIGN KEY(mgr_id) REFERENCES employee(emp_id) ON DELETE SET NULL 
 );
 ```
+#### Notice that ON DELETE SET NULL above example means when an employee is deleted; the correspond mgr_id on branch id will set to null
 #### Now we may register the foreign key since the branch table doesn't exist when creating employee table
 ```
 ALTER TABLE employee
